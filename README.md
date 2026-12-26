@@ -1,0 +1,2 @@
+# lantern
+A simple game
